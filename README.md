@@ -82,7 +82,7 @@ The dashboard includes filters that allow users to explore the data from differe
 | Origin | Compares automobiles based on their origin. |
 | Maximum Price | Allows users to explore automobiles within a selected price limit. |
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 
 | Component | Details |
 |---|---|
