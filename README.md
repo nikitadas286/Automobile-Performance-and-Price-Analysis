@@ -2,7 +2,7 @@
 
 ---
 
-## 📊 Project Dashboard
+##  Project Dashboard
 
 <img width="1220" height="851" alt="Automobile_project" src="https://github.com/user-attachments/assets/ce882db7-d7b3-47d1-b253-f4ffe315ad63" />
 
@@ -10,7 +10,7 @@
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 The **Automobile Performance & Price Analysis** project focuses on analyzing automobile data to understand pricing patterns, engine performance, fuel efficiency, vehicle categories, and manufacturer distribution.
 
@@ -18,7 +18,7 @@ Using the **Cars93 dataset**, this project presents key performance indicators (
 
 The dashboard helps users compare automobile manufacturers, explore vehicle types, understand price distributions, and evaluate differences in horsepower and average pricing.
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 - Analyze automobile prices across different vehicle categories and origins.
 - Compare average horsepower across manufacturers.
@@ -27,7 +27,7 @@ The dashboard helps users compare automobile manufacturers, explore vehicle type
 - Examine the number of cars represented by each manufacturer.
 - Present important metrics through an interactive dashboard.
 
-## 📂 Dataset Information
+##  Dataset Information
 
 | Attribute | Description |
 |---|---|
@@ -40,7 +40,7 @@ The dashboard helps users compare automobile manufacturers, explore vehicle type
 
 **Dataset Link:** [Cars93 Dataset – Kaggle](https://www.kaggle.com/datasets/anand0427/cars93)
 
-## 📈 Key Performance Indicators (KPIs)
+##  Key Performance Indicators (KPIs)
 
 The dashboard highlights four important metrics:
 
@@ -51,7 +51,7 @@ The dashboard highlights four important metrics:
 |  Average City MPG | **22.4** | Average city fuel efficiency |
 |  Average Price | **19.5K USD** | Average automobile price |
 
-## 📊 Dashboard Visualizations
+##  Dashboard Visualizations
 
 The dashboard contains the following visualizations:
 
@@ -63,7 +63,7 @@ The dashboard contains the following visualizations:
 | 4 | Price Distribution | Histogram | Identifies the most common automobile price ranges. |
 | 5 | Number of Cars by Manufacturer | Horizontal Bar Chart | Compares the number of automobile records for each manufacturer. |
 
-## 🔍 Key Insights
+##  Key Insights
 
 - **Vehicle Categories:** Midsize cars represent the largest share of the dataset at approximately 23.66%, followed by Small cars at 22.58%.
 - **Manufacturer Distribution:** Ford has the highest visible manufacturer count with 8 cars, followed by Chevrolet with 7 and Dodge with 6.
@@ -71,7 +71,7 @@ The dashboard contains the following visualizations:
 - **Engine Performance:** Average horsepower varies across manufacturers, with some manufacturers showing considerably higher average engine power.
 - **Overall Pricing:** The average automobile price is approximately $19,500.
 
-## 🎛️ Interactive Dashboard Filters
+##  Interactive Dashboard Filters
 
 The dashboard includes filters that allow users to explore the data from different perspectives.
 
@@ -92,7 +92,7 @@ The dashboard includes filters that allow users to explore the data from differe
 | Visualization | KPI cards, scatter plot, pie chart, histogram, and bar/column charts |
 | Documentation | GitHub README |
 
-## 💡 Conclusion
+##  Conclusion
 
 The Automobile Performance & Price Analysis dashboard provides a clear overview of automobile pricing, engine performance, fuel efficiency, vehicle categories, and manufacturer distribution.
 
